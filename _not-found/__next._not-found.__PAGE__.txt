@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/photographyp/_next/static/chunks/1wl7wyzb97wlc.js"
+3:I[42724,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:I[27201,["$2"],"IconMark"]
+:HL["/photographyp/_next/static/chunks/16pgneygqkanp.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"closing","children":[["$","h1",null,{"className":"display","children":"This page isn’t here"}],["$","$L6",null,{"className":"button button-butter","href":"/portfolio","children":"See the portfolio"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/photographyp/_next/static/chunks/16pgneygqkanp.css","precedence":"next"}],["$","script","script-0",{"src":"/photographyp/_next/static/chunks/1wl7wyzb97wlc.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"closing","children":[["$","h1",null,{"className":"display","children":"This page isn’t here"}],["$","$L6",null,{"className":"button button-butter","href":"/portfolio","children":"See the portfolio"}]]}],[]]}]}],["$","footer",null,{"className":"footer","children":[["$","p",null,{"className":"footer-mark","children":[["$","span",null,{"children":"by"}]," Brynn Rileigh"]}],["$","div",null,{"className":"footer-row","children":[["$","p",null,{"children":"Based in Virginia and wherever you take me"}],["$","nav",null,{"aria-label":"Footer","children":[["$","$L6",null,{"href":"/portfolio","children":"Portfolio"}],["$","$L6",null,{"href":"/elopements","children":"Elopements"}],["$","$L6",null,{"href":"/about","children":"About"}],["$","$L6",null,{"href":"/inquire","children":"Inquire"}],["$","a",null,{"href":"https://www.instagram.com/bybrynnrileigh/","children":"Instagram"}]]}]]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#222b1a"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Brynn Rileigh, Virginia and travel photographer"}],["$","meta","1",{"name":"description","content":"Brynn Rileigh photographs couples, families, seniors, weddings and elopements in Virginia and beyond, on 35mm film, Super 8 and digital."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Brynn Rileigh, Virginia and travel photographer"}],["$","meta","4",{"property":"og:description","content":"Brynn Rileigh photographs couples, families, seniors, weddings and elopements in Virginia and beyond, on 35mm film, Super 8 and digital."}],["$","meta","5",{"property":"og:site_name","content":"by Brynn Rileigh"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Brynn Rileigh, Virginia and travel photographer"}],["$","meta","9",{"name":"twitter:description","content":"Brynn Rileigh photographs couples, families, seniors, weddings and elopements in Virginia and beyond, on 35mm film, Super 8 and digital."}],["$","link","10",{"rel":"icon","href":"/photographyp/icon.svg?icon.1hoquh0htd4n6.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"OL8yS9v7CsjJsJTs3HONw"}
+f:null
+8:300
+17:true
+8:C
+a:"$undefined"
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

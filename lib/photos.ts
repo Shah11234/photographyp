@@ -25,6 +25,11 @@ export function photosIn(folder: string): Photo[] {
   return fs.readdirSync(dir).filter((f) => isImage.test(f)).sort().map((f) => read(folder, f));
 }
 
+/** All site photos whose name starts with a prefix: hero-1.jpg, hero-2.jpg … */
+export function sitePhotos(prefix: string, alt: string): Photo[] {
+  return photosIn("site").filter((p) => decodeURIComponent(p.src).split("/").pop()!.startsWith(prefix)).map((p) => ({ ...p, alt }));
+}
+
 /** A named single photo: public/photos/site/<name>.jpg (or png, webp, avif). */
 export function sitePhoto(name: string, alt: string): Photo | undefined {
   const dir = path.join(root, "site");

@@ -13,6 +13,20 @@ npm run dev
 
 Open http://localhost:3000.
 
+## Put it online (GitHub Pages)
+
+The live site is the `gh-pages` branch. To update it after a change:
+
+```bash
+npm run build:pages
+touch out/.nojekyll
+npx gh-pages -d out --dotfiles
+```
+
+In the repo's Settings > Pages, the source must be "Deploy from a branch", `gh-pages`, `/ (root)`.
+
+Note: GitHub's free plan only allows Pages on public repositories.
+
 ## Add photos
 
 Drop files into these folders. No code changes are needed.
@@ -38,7 +52,7 @@ All reviews, the about story and session descriptions are in `content/site.ts`. 
 
 1. Create a form at a service such as Formspree, using Brynn's email.
 2. Copy `.env.example` to `.env.local` and paste in the form address.
-3. Add the same `NEXT_PUBLIC_FORM_ENDPOINT` setting to the hosting service, then redeploy.
+3. Rebuild and publish again (see "Put it online").
 
 Until then, the form tells visitors to message Brynn on Instagram.
 

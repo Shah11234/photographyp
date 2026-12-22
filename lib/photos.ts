@@ -5,6 +5,7 @@ import { imageSize } from "image-size";
 export type Photo = { src: string; width: number; height: number; alt: string };
 
 const root = path.join(process.cwd(), "public", "photos");
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const isImage = /\.(jpe?g|png|webp|avif)$/i;
 
 // "02-walking-by-the-river.jpg" becomes the description "walking by the river"
@@ -14,7 +15,7 @@ function describe(file: string) {
 
 function read(folder: string, file: string): Photo {
   const { width, height } = imageSize(fs.readFileSync(path.join(root, folder, file)));
-  return { src: `/photos/${folder}/${encodeURIComponent(file)}`, width, height, alt: describe(file) || `Photograph from ${folder}` };
+  return { src: `${base}/photos/${folder}/${encodeURIComponent(file)}`, width, height, alt: describe(file) || `Photograph from ${folder}` };
 }
 
 /** Every photo in public/photos/<folder>, in file name order. */

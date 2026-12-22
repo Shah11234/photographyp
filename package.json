@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "npx serve out",
+    "build:pages": "PAGES_BASE_PATH=/photographyp next build"
   },
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.3.1",
